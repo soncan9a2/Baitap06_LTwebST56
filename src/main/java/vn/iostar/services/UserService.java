@@ -1,0 +1,20 @@
+package vn.iostar.services;
+
+import java.util.List;
+
+import vn.iostar.entity.User;
+
+public interface UserService {
+	void insert(User user);
+	void update(User user);
+	void delete(int userId) throws Exception;
+	User findById(int userId);
+	User findByUsernameAndPassword(String username, String password);
+	List<User> findAll();
+	List<User> findByUsername(String username);
+	List<User> findByEmail(String email);
+	List<User> findAll(int page, int pagesize);
+	int count();
+	boolean checkExistUsername(String username);
+	boolean checkExistEmail(String email);
+}
